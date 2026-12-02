@@ -1,6 +1,6 @@
 <?php
 
-$cfg	= array(
+return array(
 	'sar'	=> array(
 		'blocks'	=> array(
 			// Blocs to ignore

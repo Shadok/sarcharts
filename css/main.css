@@ -10,12 +10,12 @@ body {
 #alert { margin-top: 10px; }
 
 .nav-graph, .nav-pdf { cursor: pointer; }
-.ui-helper-hidden-accessible { position: absolute; left:-999em; }
 
 div.graph {
 	display: block;
 	margin: -48px 0 20px 0;
 	width: 100%;
+	scroll-margin-top: 110px;
 }
 
 canvas {
